@@ -1,0 +1,1 @@
+flutter pub add sqflite path_provider intl 
